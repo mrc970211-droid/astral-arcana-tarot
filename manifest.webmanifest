@@ -1,0 +1,26 @@
+{
+  "name": "ASTRAL ARCANA · 寰宇星典 — 七十八牌星际塔罗",
+  "short_name": "寰宇星典",
+  "description": "璀璨星核浑天仪统御十二宇宙天体，支持 78 牌星河扇阵亲手抽牌、五大星际牌阵、双模 AI 星灵解牌、本命星牌测算与高清星签导出。",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#02050e",
+  "theme_color": "#02050e",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
